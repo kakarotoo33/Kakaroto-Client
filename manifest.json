@@ -1,0 +1,95 @@
+{
+  "manifest_version": 3,
+  "name": "Kakaroto Client",
+  "version": "1.5.0",
+  "description": "Kakaroto Client: personaliza Haxball con tu propio fondo, colores, tiempo, pelotas de los Mundiales, sonidos y m\u00e1s.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Kakaroto Client: abre Haxball",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "*://*.haxball.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.haxball.com/*"
+      ],
+      "js": [
+        "audio-tap.js",
+        "shared.js",
+        "disc3d.js",
+        "sound.js",
+        "kkm.js",
+        "marca.js",
+        "inject.js",
+        "hook.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "*://*.haxball.com/*"
+      ],
+      "js": [
+        "reloj.js",
+        "espejo.js",
+        "defaults.js",
+        "disc3d-ui.js",
+        "board.js",
+        "video.js",
+        "game.js",
+        "content.js",
+        "menu.js",
+        "quick.js",
+        "wheel.js",
+        "px.js",
+        "hax.js",
+        "practice.js",
+        "ui.js",
+        "acc.js",
+        "progreso.js",
+        "social.js",
+        "kk.js",
+        "conexion.js",
+        "bros.js",
+        "retos.js",
+        "salas.js",
+        "gol.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "css": [
+        "skin.css"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "img/panther.png"
+      ],
+      "matches": [
+        "*://*.haxball.com/*"
+      ]
+    }
+  ]
+}

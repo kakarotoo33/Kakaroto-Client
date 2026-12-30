@@ -1,0 +1,11 @@
+Kakaroto Client 1.5.0
+
+ACTUALIZAR LA EXTENSION SIN PERDER EL PROGRESO
+No la quites de Chrome. Copia estos archivos ENCIMA de la carpeta que ya usas
+(la misma carpeta) y pulsa el boton de recargar en chrome://extensions.
+
+COPIA DEL PROGRESO (tambien para pasarlo al .exe)
+Dentro de Haxball: Ctrl+Shift+E guarda un archivo, Ctrl+Shift+I lo restaura.
+
+FPS
+F9 desbloquea / vuelve a los FPS normales (tambien en Ajustes > Video > Limite de FPS).
